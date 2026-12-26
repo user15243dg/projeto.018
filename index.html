@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="pt-BR">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+  <title>
+   Zero18 Burger | Hambúrguer artesanal em Presidente Prudente
+  </title>
+  <meta content="Site da Zero18 Burger, hamburgueria em Presidente Prudente, com cardápio em que se monta o pedido e envia pelo WhatsApp, horários, endereço e Instagram. Visual de cartaz em azul, amarelo e vermelho-tomate." name="claude:search"/>
+  <meta content="Hambúrgueres artesanais, porções e milk-shake no Jardim Bongiovani, Presidente Prudente. Monte seu pedido e envie pelo WhatsApp." name="description"/>
+  <meta content="Zero18 Burger | Presidente Prudente" property="og:title"/>
+  <meta content="Hambúrguer artesanal, porções e milk-shake no Jardim Bongiovani." property="og:description"/>
+  <meta content="website" property="og:type"/>
+  <meta content="pt_BR" property="og:locale"/>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;display=swap" rel="stylesheet"/>
+  <script type="application/ld+json">
+   {"@context":"https://schema.org","@type":"Restaurant","name":"Zero18 Burger","servesCuisine":"Hambúrguer","telephone":"+55-18-99201-9279","sameAs":["https://www.instagram.com/zero18burger/"],"address":{"@type":"PostalAddress","streetAddress":"Rua Manoel Eugênio, 130, Jardim Bongiovani","addressLocality":"Presidente Prudente","addressRegion":"SP","postalCode":"19050-300","addressCountry":"BR"}}
+  </script>
+  <style>
+:root {
+  --bg: #fff;
+  --ink: #0d1b52;
+  --blue: #1b3fd1;
+  --yel: #ffdc4a;
+  --red: #d93a1c;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #08102f;
+    --ink: #eef1ff;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #08102f;
+  --ink: #eef1ff;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: env(safe-area-inset-top, 0px); }
+body { background: var(--bg); color: var(--ink); font: 17px/1.55 Archivo, system-ui, sans-serif; }
+a { color: inherit; }
+h1, h2, h3 { font-stretch: 120%; font-weight: 900; line-height: 1.02; }
+h2 { font-size: clamp(1.9rem, 6vw, 3.4rem); margin-bottom: 20px; }
+.p { padding: 40px 20px; }
+@media (min-width: 900px) { .p { padding: 64px 56px; } }
+.blue { background: var(--blue); color: #fff; }
+.yel { background: var(--yel); color: #0d1b52; }
+.red { background: var(--red); color: #fff; }
+.btn {
+  display: inline-block;
+  font: 800 1rem Archivo, system-ui, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+  background: var(--yel);
+  color: #0d1b52;
+  border: 3px solid #0d1b52;
+  padding: 11px 20px;
+  box-shadow: 4px 4px 0 #0d1b52;
+  transition: transform 0.12s, box-shadow 0.12s;
+}
+.btn:active { transform: translate(4px, 4px); box-shadow: none; }
+:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+.hero { display: grid; }
+@media (min-width: 900px) { .hero { grid-template-columns: 1.25fr 1fr; } }
+.hero nav { display: flex; flex-wrap: wrap; gap: 18px; font-weight: 700; margin-bottom: 48px; }
+.hero nav strong { margin-right: auto; font-stretch: 125%; font-weight: 900; }
+h1 { font-size: clamp(2.6rem, 7vw, 5rem); }
+.hero p { font-size: 1.2rem; max-width: 30em; margin: 18px 0 28px; }
+.zero { display: grid; place-content: center; text-align: center; border-bottom: 8px solid #0d1b52; }
+.zero b { font-size: clamp(9rem, 28vw, 19rem); font-stretch: 62%; font-weight: 900; line-height: 0.85; color: var(--red); }
+.zero span { font-weight: 800; font-size: 1.3rem; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.facts div { padding: 22px 20px; font-weight: 600; }
+.facts strong { display: block; font-size: 2rem; font-stretch: 120%; font-weight: 900; }
+.list { display: grid; gap: 0 40px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); }
+.cat { grid-column: 1 / -1; margin: 28px 0 4px; font-size: 1.5rem; color: var(--ink); border-bottom: 5px solid var(--ink); padding-bottom: 6px; }
+.row { display: flex; gap: 14px; align-items: center; padding: 16px 0; border-bottom: 1px solid #8892c066; }
+.row > div:first-child { flex: 1; }
+.row h4 { font-size: 1.2rem; font-weight: 800; }
+.row img { width: 80px; height: 80px; object-fit: cover; }
+.q { display: flex; align-items: center; gap: 8px; font-weight: 800; }
+.q button { width: 40px; height: 40px; border: 3px solid var(--ink); background: none; color: var(--ink); font: 900 1.3rem/1 Archivo, sans-serif; cursor: pointer; }
+.q button:last-child { background: var(--yel); color: #0d1b52; border-color: #0d1b52; }
+.duo { display: grid; }
+@media (min-width: 900px) { .duo { grid-template-columns: 1fr 1fr; } }
+details { border-top: 2px solid currentColor; padding: 14px 0; }
+summary { font-weight: 800; cursor: pointer; }
+address { font-style: normal; font-size: 1.25rem; margin-bottom: 22px; }
+.acts { display: flex; flex-wrap: wrap; gap: 14px; }
+footer { padding: 28px 20px 110px; text-align: center; }
+.bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  padding-bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  background: #0d1b52;
+  color: #fff;
+  font-weight: 700;
+}
+.bar .btn { box-shadow: none; }
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
+</style>
+ </head>
+ <body>
+  <header class="hero">
+   <div class="p blue">
+    <nav aria-label="Principal">
+     <strong>
+      ZERO18 BURGER
+     </strong>
+     <a href="#cardapio">
+      Cardápio
+     </a>
+     <a href="#visite">
+      Visite
+     </a>
+    </nav>
+    <h1>
+     Hambúrguer artesanal com sotaque do 018
+    </h1>
+    <p>
+     Lanches robustos, porções para dividir e milk-shake no Jardim Bongiovani. Chame a turma.
+    </p>
+    <a class="btn" href="#cardapio">
+     Montar meu pedido
+    </a>
+   </div>
+   <div aria-hidden="true" class="p yel zero">
+    <b>
+     018
+    </b>
+    <span>
+     Presidente Prudente
+    </span>
+   </div>
+  </header>
+  <main>
+   <div class="facts red">
+    <div>
+     <strong>
+      ★ 4,6
+     </strong>
+     403 avaliações no Google Maps, na data da consulta
+    </div>
+    <div>
+     <strong>
+      Desde as 18h
+     </strong>
+     Em geral até 22h30. Confirme o dia.
+    </div>
+    <div>
+     <strong>
+      Acessível
+     </strong>
+     Entrada, banheiro e assentos
+    </div>
+   </div>
+   <section class="p" id="cardapio">
+    <h2>
+     Escolha, some e mande
+    </h2>
+    <p>
+     Toque no + para montar o pedido. Valores e disponibilidade são confirmados na conversa pelo WhatsApp.
+    </p>
+    <div class="list" id="menu">
+    </div>
+   </section>
+   <div class="duo">
+    <section class="p yel">
+     <h2>
+      Antes de pedir
+     </h2>
+     <details>
+      <summary>
+       Quanto custa?
+      </summary>
+      <p>
+       Envie sua lista pelo WhatsApp e confirme os valores atuais.
+      </p>
+     </details>
+     <details>
+      <summary>
+       Posso personalizar o lanche?
+      </summary>
+      <p>
+       Há opções de personalização. Diga na conversa o que quer mudar.
+      </p>
+     </details>
+     <details>
+      <summary>
+       Tenho alergia ou restrição.
+      </summary>
+      <p>
+       Avise a equipe e confirme os ingredientes antes de pedir.
+      </p>
+     </details>
+     <details>
+      <summary>
+       Qual o horário no domingo?
+      </summary>
+      <p>
+       Pode variar. Confirme pelo WhatsApp antes de sair.
+      </p>
+     </details>
+    </section>
+    <section class="p blue" id="visite">
+     <h2>
+      Cola aqui
+     </h2>
+     <address>
+      Rua Manoel Eugênio, 130
+      <br/>
+      Jardim Bongiovani, Presidente Prudente, SP
+      <br/>
+      CEP 19050-300
+      <br/>
+      <a href="tel:+5518992019279">
+       (18) 99201-9279
+      </a>
+     </address>
+     <div class="acts">
+      <a class="btn" href="https://www.google.com/maps/place/?q=place_id:ChIJAc3lM1T1k5QRkQB4l00U87M" rel="noopener" target="_blank">
+       Ver no mapa
+      </a>
+      <a class="btn" href="https://www.instagram.com/zero18burger/" rel="noopener" target="_blank">
+       Seguir no Instagram
+      </a>
+     </div>
+    </section>
+   </div>
+  </main>
+  <footer>
+   Zero18 Burger, Presidente Prudente, SP
+  </footer>
+  <div class="bar">
+   <span aria-live="polite" id="total">
+   </span>
+   <a class="btn" id="send" rel="noopener" target="_blank">
+    Chamar no WhatsApp
+   </a>
+  </div>
+  <script>
+/*
+ * CARDÁPIO
+ * Edite a lista abaixo para adicionar ou alterar produtos.
+ * Campos opcionais: preco: "R$ 00,00" e foto: "data:image/...".
+ */
+const produtos = [
+  ["Hambúrgueres", "Gladiador", "Consulte os ingredientes."],
+  ["Hambúrgueres", "Rei Costela", "Para quem é fã de costela."],
+  ["Hambúrgueres", "Tropical", "Geleia de abacaxi com pimenta e cream cheese."],
+  ["Porções", "Batata frita", "Para dividir na mesa."],
+  ["Porções", "Batata com costela", "Batata frita com costela."],
+  ["Porções", "Porção com bacon e cheddar", "Consulte as opções e tamanhos."],
+  ["Bebidas", "Milk-shake de Nutella", "Para acompanhar ou fechar a noite."]
+].map(([categoria, nome, descricao]) => ({
+  categoria,
+  nome,
+  descricao,
+  quantidade: 0
+}));
+
+const criarElemento = (tag, classe, texto) => {
+  const elemento = document.createElement(tag);
+
+  if (classe) {
+    elemento.className = classe;
+  }
+
+  if (texto != null) {
+    elemento.textContent = texto;
+  }
+
+  return elemento;
+};
+
+const botaoEnviar = document.getElementById("send");
+const textoTotal = document.getElementById("total");
+const menu = document.getElementById("menu");
+
+function atualizarPedido() {
+  const selecionados = produtos.filter((produto) => produto.quantidade > 0);
+  const quantidadeTotal = selecionados.reduce(
+    (total, produto) => total + produto.quantidade,
+    0
+  );
+
+  textoTotal.textContent = quantidadeTotal
+    ? `${quantidadeTotal} ${quantidadeTotal > 1 ? "itens" : "item"} no pedido`
+    : "Seu pedido está vazio";
+
+  botaoEnviar.textContent = quantidadeTotal
+    ? "Enviar pedido"
+    : "Chamar no WhatsApp";
+
+  const mensagem = quantidadeTotal
+    ? `Olá! Quero pedir:
+${selecionados
+        .map((produto) => `${produto.quantidade}x ${produto.nome}`)
+        .join("\n")}
+Pode confirmar o valor?`
+    : "Olá! Vim pelo site da Zero18 e quero fazer um pedido.";
+
+  botaoEnviar.href = `https://wa.me/5518992019279?text=${encodeURIComponent(mensagem)}`;
+}
+
+let ultimaCategoria = "";
+
+produtos.forEach((produto) => {
+  if (produto.categoria !== ultimaCategoria) {
+    ultimaCategoria = produto.categoria;
+    menu.append(criarElemento("h3", "cat", ultimaCategoria));
+  }
+
+  const linha = criarElemento("div", "row");
+  const informacoes = criarElemento("div");
+  const controles = criarElemento("div", "q");
+  const quantidade = criarElemento("span", "", 0);
+
+  informacoes.append(
+    criarElemento("h4", "", produto.nome),
+    criarElemento("p", "", produto.descricao)
+  );
+
+  if (produto.preco) {
+    informacoes.append(criarElemento("strong", "", produto.preco));
+  }
+
+  if (produto.foto) {
+    const imagem = criarElemento("img");
+    imagem.src = produto.foto;
+    imagem.alt = produto.nome;
+    linha.append(imagem);
+  }
+
+  const criarBotaoQuantidade = (simbolo, alteracao, acao) => {
+    const botao = criarElemento("button", "", simbolo);
+    botao.type = "button";
+    botao.setAttribute("aria-label", `${acao} ${produto.nome}`);
+
+    botao.addEventListener("click", () => {
+      produto.quantidade = Math.max(0, produto.quantidade + alteracao);
+      quantidade.textContent = produto.quantidade;
+      atualizarPedido();
+    });
+
+    return botao;
+  };
+
+  controles.append(
+    criarBotaoQuantidade("−", -1, "Remover"),
+    quantidade,
+    criarBotaoQuantidade("+", 1, "Adicionar")
+  );
+
+  linha.append(informacoes, controles);
+  menu.append(linha);
+});
+
+atualizarPedido();
+</script>
+ </body>
+</html>
